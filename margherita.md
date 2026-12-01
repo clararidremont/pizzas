@@ -7,3 +7,9 @@ __Base:__ tomato sauce
 __Topping:__
 - Mozzarella
 - Basil
+
+*Note:*
+It is said that this pizza has only three ingredients
+corresponding to the three colors on the Italian flag.
+Nevertheless,it is always good and *authorized* to add
+olive oil, salt, or oregano.
